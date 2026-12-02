@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner-linkedin.png" alt="art'vannah - Quentin Vannarath, développeur web à Rouen" width="100%">
+  <img src="./banner-linkedin.png" alt="art'vannah — Quentin Vannarath, développeur web à Rouen" width="100%">
 </p>
 
 # Quentin Vannarath
@@ -21,14 +21,14 @@ Je transforme des maquettes Figma en sites sur mesure, animés et rapides. Je tr
 Quand un projet a besoin d'un front plus libre ou plus rapide, je sépare le contenu de l'affichage :
 
 - **Front en Next.js** : rendu statique ou serveur selon les pages, images optimisées, transitions et animations GSAP
-- **Le CMS qui convient au projet** : Payload CMS, WordPress en headless, ou toute source qui expose une API REST ou GraphQL
+- **Le CMS qui convient au projet** : WordPress en headless, ou toute source qui expose une API REST ou GraphQL
 - **Une édition simple pour le client** : les équipes gardent un back-office clair, le front reste rapide et sur mesure
 
 ## Stack
 
 | | |
 |---|---|
-| CMS | WordPress (Sage, headless), Payload CMS, Shopify, Webflow |
+| CMS | WordPress (Sage, headless), Shopify, Webflow |
 | Front | JavaScript (ES6), React, Next.js, Vue.js, Blade, Liquid |
 | Style | SCSS (BEM / RSCSS), Tailwind CSS, Styled-Components |
 | Motion | GSAP, ScrollTrigger, Lenis, Taxi.js, Locomotive Scroll, Lottie |
