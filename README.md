@@ -1,18 +1,56 @@
-<h1 align="center">Hi 👋, I'm Quentin Vannarath</h1>
-<h3 align="center">A passionate Full Stack Developer from France</h3>
-
-- 🔭 I’m currently working at [Artvannah](https://artvannah.fr/)
-
-- 📫 How to reach me **qvannarathdev@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/quentin-vannarath-931b4a138/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="quentin-vannarath-931b4a138/" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://media.licdn.com/dms/image/v2/D4E16AQHfzzPh2dMz_A/profile-displaybackgroundimage-shrink_350_1400/B4EaI29cGaIkAU-/0/1796218405629?e=1798070400&v=beta&t=xSSlA8P7m1__vdirzNbzQdmqt0obOvbBce1Y2jWy9aA" alt="art'vannah — Quentin Vannarath, développeur web à Rouen" width="100%">
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://ionicframework.com" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Ionic_Logo.svg" alt="ionic" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://symfony.com" target="_blank" rel="noreferrer"> <img src="https://symfony.com/logos/symfony_black_03.svg" alt="symfony" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+# Quentin Vannarath
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=qvan27&show_icons=true&locale=en&layout=compact" alt="qvan27" /></p>
+Développeur web freelance basé à Rouen, sous le nom **art'vannah**.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=qvan27&show_icons=true&locale=en" alt="qvan27" /></p>
+Je transforme des maquettes Figma en sites sur mesure, animés et rapides. Je travaille surtout avec des agences et des studios créatifs, en marque blanche ou en renfort technique, et aussi directement avec des marques et des indépendants.
+
+## Ce que je fais
+
+- **WordPress sur mesure** : thèmes Sage (Blade, Vite), ACF, multisite
+- **Next.js & headless** : sites et front-ends React découplés du CMS
+- **Shopify** : thèmes Liquid sur mesure, sections et blocs administrables
+- **Intégration pixel perfect** : de Figma ou Adobe XD au code, mobile-first
+- **Motion** : animations au scroll, timelines et transitions de page qui restent performantes
+
+## Next.js & headless
+
+Quand un projet a besoin d'un front plus libre ou plus rapide, je sépare le contenu de l'affichage :
+
+- **Front en Next.js** : rendu statique ou serveur selon les pages, images optimisées, transitions et animations GSAP
+- **Le CMS qui convient au projet** : Payload CMS, WordPress en headless, ou toute source qui expose une API REST ou GraphQL
+- **Une édition simple pour le client** : les équipes gardent un back-office clair, le front reste rapide et sur mesure
+
+## Stack
+
+| | |
+|---|---|
+| CMS | WordPress (Sage, headless), Payload CMS, Shopify, Webflow |
+| Front | JavaScript (ES6), React, Next.js, Vue.js, Blade, Liquid |
+| Style | SCSS (BEM / RSCSS), Tailwind CSS, Styled-Components |
+| Motion | GSAP, ScrollTrigger, Lenis, Taxi.js, Locomotive Scroll, Lottie |
+| Data | GraphQL, REST, PHP |
+
+## Quelques projets
+
+| Projet | Avec | Stack |
+|---|---|---|
+| [ECM Réunion](https://ecm-reunion.fr/) | Beaucoup Studio | WordPress (Sage), Tailwind, GSAP, Lenis, Taxi.js |
+| [Riôtel](https://www.riotel.com/) | Akaru | WordPress, Tailwind, GSAP, Lenis, Taxi.js |
+| [Bechu et Associés](https://www.bechuetassocies.com/fr) | Digital Cover · Corentin Magnetti | WordPress headless, Next.js, GraphQL, GSAP |
+| [Le 3bis](https://le3bis.com/) | Digital Cover · Nathan Soares | WordPress multisite (Sage), GSAP, Lenis, Taxi.js |
+| [Bondet](https://bondet.com/) | Cyril Bationo · Justine Manigaud | Shopify, Liquid, Tailwind, GSAP, Leaflet |
+| [Armis](https://armis.tech/) | Salomé Fize | WordPress (Sage), GSAP, Lenis |
+
+19 sites en ligne à ce jour. Tous sur [artvannah.fr](https://artvannah.fr/).
+
+## Travailler ensemble
+
+Agence, studio ou marque, je peux reprendre une maquette de bout en bout ou rejoindre une équipe sur un projet en cours. Au TJM ou au forfait.
+
+- Site : [artvannah.fr](https://artvannah.fr/)
+- LinkedIn : [Quentin Vannarath](https://www.linkedin.com/in/quentin-vannarath-931b4a138/)
+- Mail : [qvannarathdev@gmail.com](mailto:qvannarathdev@gmail.com)
