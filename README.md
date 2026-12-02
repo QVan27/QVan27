@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media.licdn.com/dms/image/v2/D4E16AQHfzzPh2dMz_A/profile-displaybackgroundimage-shrink_350_1400/B4EaI29cGaIkAU-/0/1796218405629?e=1798070400&v=beta&t=xSSlA8P7m1__vdirzNbzQdmqt0obOvbBce1Y2jWy9aA" alt="art'vannah — Quentin Vannarath, développeur web à Rouen" width="100%">
+  <img src="./banner-linkedin.png" alt="art'vannah - Quentin Vannarath, développeur web à Rouen" width="100%">
 </p>
 
 # Quentin Vannarath
